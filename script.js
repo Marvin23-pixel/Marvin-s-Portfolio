@@ -11,7 +11,7 @@
    * Config — edit these
    * ------------------------------------------------------------------ */
   const CONFIG = {
-    email: 'marvelousnsikaksolomon@gmail.com',
+    email: 'marveloussolomon90@gmail.com',
 
     // Optional: paste a form endpoint (e.g. Formspree: 'https://formspree.io/f/xxxxxxx')
     // to send messages straight from the page. Left empty, the form opens the
@@ -22,7 +22,7 @@
 
     // Fill these in to turn the project links on. Empty ones show "coming soon".
     links: {
-      'workhouse-demo': 'https://work-house-gamma.vercel.app',
+      'workhouse-demo': 'https://workhousee.vercel.app/',
       'workhouse-repo': '',
       'digisol-demo': '',
       'digisol-repo': '',
